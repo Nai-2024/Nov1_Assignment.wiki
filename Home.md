@@ -7,7 +7,7 @@ This is the Wiki Portion of my Third Assignment.
 <a href = '#usage'>Usage</a> <br>
 <a href='#contribution'>Contribution</a> <br>
 <a href='#credits'>Credits</a> <br>
-<a href ='license'>License</a> <br>
+<a href ='#license'>License</a> <br>
 
 <h1 id = 'installation'>Installation</h1> 
 <p>To get started with my projects, you'll need to follow a few simple steps for installation. First, ensure you have the required software installed on your machine. For most web applications, this includes Node.js and npm (Node Package Manager). You can download them from nodejs.org. Once you have these prerequisites, clone the repository by running git clone https://github.com/your-username/repository-name.git in your terminal. Navigate to the project directory using cd repository-name, and then install the necessary dependencies with npm install. For Python projects, ensure you have Python 3.x installed, and use pip install -r requirements.txt to install the required libraries. After completing these steps, you should be ready to run the project locally! If you encounter any issues, please refer to the README file or reach out for support.</p>
